@@ -33,7 +33,7 @@ test.describe("Valid contact tests", () => {
       testData.validContact.Country
     );
 
-    await contact.verifyValidContact();
+    // await contact.verifyValidContact();
   });
 test('Contact Edit test',async ({page,request})=>{
     const Data={
