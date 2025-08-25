@@ -67,7 +67,7 @@ test.only('Contact Delete test',async ({page,request})=>{
         "city": "City 1",
         "stateProvince": "State 1",
         "postalCode": "12345",
-        "country": "Nepal"
+        // "country": "Nepal"
     };
     const contact=new ContactPage(page);
     accessToken=await authenticateUser(logindata.validuser.userName,logindata.validuser.password,{request});
