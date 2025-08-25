@@ -1,0 +1,10 @@
+{
+    "validuser":{
+        "userName":"kequingmain55@gmail.com",
+        "password":"heheboii88"
+    },
+    "inValidUser":{
+        "userName":"kequingmain55@gmail.com",
+        "password":"qwerty"
+    }
+}
